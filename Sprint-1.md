@@ -22,7 +22,7 @@ Ao término desta sprint...
 
 
 
-# 🗓️YouTrack [Clique aqui para saber mais](https)
+# 🗓️YouTrack [Clique aqui para saber mais](https://inine.youtrack.cloud/reports)
 
 
 # 📉Burndown
