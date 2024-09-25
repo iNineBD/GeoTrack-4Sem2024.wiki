@@ -2,12 +2,14 @@
 
 # 🎯Objetivos da Sprint
 
-Desenvolver interações com o mapa, contendo as funções de arrastar e ampliar, para navegar com facilidade pela área geográfica de interesse e ter uma visão detalhada dos dados plotados no mapa. Além disso, aplicar uma visão clara da geolocalização apartir do uso de alfinetes, exibindo os pontos de localização no mapa, representando as paradas nos trajetos coletados.
+Desenvolver interações com o mapa, contendo as funções de arrastar e ampliar, para navegar com facilidade pela área geográfica de interesse e ter uma visão detalhada dos dados plotados no mapa. Além disso, aplicar uma visão clara da geolocalização a partir do uso de marcadores, exibindo os pontos de localização no mapa, representando as paradas nos trajetos coletados.
 
-Definição de filtros considerando um que forneça resultados por pessoa através de uma lista, obtendo os seus respectivos dispositivos e um por intervalo de tempo, utilizando um calendário, para trazer os resultados restritos ao período selecionado.
+Definição de filtros, sendo eles:
+- Por pessoa através de uma lista, obtendo os seus respectivos dispositivos;
+- Por dispositivo através de uma lista;
+- Por intervalo de tempo, utilizando um calendário, para trazer os resultados restritos ao período selecionado.
  
 Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geolocalização, gerados por IOTS, de maneira rápida e confiável.
-
 
 # editar
 
