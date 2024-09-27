@@ -20,7 +20,7 @@ Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geoloca
 ![image](https://github.com/user-attachments/assets/a07002fa-f813-4b81-9f46-232632ca40aa)
 
 
-## :computer: Tela de Apresentação 
+## 💻 Tela de Apresentação 
 O usuário é recebido por uma tela de apresentação que contem um mapa e uma aba na lateral esquerda, que ao clicar, exibe a opção de "Home" e "Filtrar". Ao selecionar "Filtrar" é possível iniciar as seguintes consultas:
 - Usuários
 - Dispositivo 
@@ -28,13 +28,13 @@ O usuário é recebido por uma tela de apresentação que contem um mapa e uma a
 
 https://github.com/user-attachments/assets/84ef0b35-fcee-4ade-8a8f-f41ea3302b5a
 
-## :pushpin: Ponto de Parada
+## 📌 Ponto de Parada
 São considerados pontos de parada, o período em que um dispositivo permanece em uma mesma área por mais de 15 min, os mesmos são representados por "gotas"
 Para visualizar as paradas de uma pessoa, o usuário deve selecionar o "Usuário" clicando em cima do nome desejado, a partir dessa busca, o nome escolhido pode ter um ou mais dispositivo, desta forma, deve-se escolher um dispositivo para seguir a consulta clicando no campo "Dispositivo" e selecionando. Em seguida, inserir o período de tempo em que deseja visualizar, clicando em uma data de inicio e uma de fim no calendário. Para finalizar, basta clicar "Consultar". 
 Deste modo, o resultado será uma tela com um ou vários pontos de paradas referentes a uma pessoa, um dispositivo, em um certo intervalo de tempo. 
 
 
-## :calling: Funcionalidades
+## 📲 Funcionalidades
 Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar. 
 
 
