@@ -11,7 +11,14 @@ Definição de filtros, sendo eles:
  
 Por fim, desenvolver um ambiente de armazenamento e consulta de dados de geolocalização, gerados por IOTS, de maneira rápida e confiável.
 
-# editar
+# Diagrama de Entidade de Relacionamento (DER)
+
+## Modelo Conceitual
+![image](https://github.com/user-attachments/assets/89ceb14f-3a5d-4b7a-b744-8690773fb010)
+
+## Modelo Lógico 
+![image](https://github.com/user-attachments/assets/a07002fa-f813-4b81-9f46-232632ca40aa)
+
 
 ## editar
 
