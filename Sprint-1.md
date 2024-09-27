@@ -30,8 +30,12 @@ Ao término desta sprint, atingimos todos os objetivos estabelecidos. Implementa
 
 Também foi realizado a definição de filtros por pessoa, dispositivo e intervalo de tempo. Além disso, foi iniciada a estruturação do banco de dados relacional em nuvem.
 
-# 🗓️YouTrack [Clique aqui para saber mais](https://inine.youtrack.cloud/reports)
+# 🗓️YouTrack 
+
+* Relatórios [Acesse aqui para saber mais](https://inine.youtrack.cloud/reports)
+
+* Base de Conhecimento [Acesse aqui para saber mais](https://inine.youtrack.cloud/articles)
 
 
-# 📉Burndown
-(https)
+# 📉Burndown 
+[Acesse aqui para saber mais](https)
