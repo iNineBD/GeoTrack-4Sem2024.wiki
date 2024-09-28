@@ -39,6 +39,8 @@ https://github.com/user-attachments/assets/aa05f20d-59ce-4538-9b08-80c7c4ff15b0
 ## 📲 Funcionalidades
 Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar. 
 
+https://github.com/user-attachments/assets/d054cfc0-3cf8-43c9-883a-a5878e32521d
+
 
 # 📝Conclusão da Sprint
 
