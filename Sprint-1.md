@@ -33,6 +33,8 @@ São considerados pontos de parada, o período em que um dispositivo permanece e
 Para visualizar as paradas de uma pessoa, o usuário deve selecionar o "Usuário" clicando em cima do nome desejado, a partir dessa busca, o nome escolhido pode ter um ou mais dispositivo, desta forma, deve-se escolher um dispositivo para seguir a consulta clicando no campo "Dispositivo" e selecionando. Em seguida, inserir o período de tempo em que deseja visualizar, clicando em uma data de inicio e uma de fim no calendário. Para finalizar, basta clicar "Consultar". 
 Deste modo, o resultado será uma tela com um ou vários pontos de paradas referentes a uma pessoa, um dispositivo, em um certo intervalo de tempo. 
 
+https://github.com/user-attachments/assets/aa05f20d-59ce-4538-9b08-80c7c4ff15b0
+
 
 ## 📲 Funcionalidades
 Com o mouse é possível aumentar e diminuir o zoom com o scroll, ou ainda, utilizar os botões presentes no canto inferior direito da tela, que também permite navegar pelo mapa ao clicar e arrastar. 
